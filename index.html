@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joana I. Robalo</title>
+  <meta name="description" content="Simple academic homepage for Joana I. Robalo with institutional and research profile links." />
+  <style>
+    :root {
+      --bg: #f5f5f5;
+      --surface: #ffffff;
+      --text: #222222;
+      --muted: #6b6b6b;
+      --line: #dcdcdc;
+      --accent: #444444;
+      --max: 820px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(calc(100% - 2rem), var(--max));
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(245, 245, 245, 0.95);
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 0;
+    }
+
+    .brand {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    main {
+      padding: 4rem 0 4.5rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h1, h2 {
+      margin: 0 0 1rem;
+      line-height: 1.15;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.7rem);
+      margin-bottom: 0.6rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .lead {
+      color: var(--text);
+      font-size: 1.12rem;
+      max-width: 56ch;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.2rem 1.25rem;
+    }
+
+    .button-links,
+    .list-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .button-links a {
+      display: inline-block;
+      padding: 0.5rem 0.85rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      font-size: 0.92rem;
+    }
+
+    .list-links a {
+      display: inline-block;
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      background: #eeeeee;
+      border: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.2rem 0 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="brand">Joana I. Robalo</div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#links">Links</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h1>Joana I. Robalo</h1>
+      <p class="lead">Full Professor at ISPA and researcher at MARE/ARNET, working on evolution, biodiversity, conservation, fisheries, and molecular tools.</p>
+      <div class="button-links">
+        <a href="https://orcid.org/0000-0002-7470-0574" target="_blank" rel="noreferrer">ORCID</a>
+        <a href="https://www.cienciavitae.pt/portal/D211-4FAD-537A" target="_blank" rel="noreferrer">Ciência Vitae</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=6506759340" target="_blank" rel="noreferrer">Scopus</a>
+        <a href="https://www.webofscience.com/wos/author/record/HIK-2365-2022" target="_blank" rel="noreferrer">Web of Science</a>
+        <a href="https://scholar.google.com/citations?user=52b2FXMAAAAJ&hl=pt-PT" target="_blank" rel="noreferrer">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Joana_Robalo/contributions?ev=prf_act" target="_blank" rel="noreferrer">ResearchGate</a>
+        <a href="https://www.linkedin.com/in/joana-isabel-robalo-99911936/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://www.facebook.com/joana.i.robalo" target="_blank" rel="noreferrer">Facebook</a>
+      </div>
+    </section>
+
+    <section id="links">
+      <h2>Institutional and repository links</h2>
+      <div class="card">
+        <div class="list-links">
+          <a href="https://www.ispa.pt/en/" target="_blank" rel="noreferrer">ISPA</a>
+          <a href="https://www.mare-centre.pt/en/user/158" target="_blank" rel="noreferrer">MARE</a>
+          <a href="https://arnet.pt/en/organizational-and-scientific-structure-of-arnet/" target="_blank" rel="noreferrer">ARNET</a>
+          <a href="https://repositorio.ispa.pt/" target="_blank" rel="noreferrer">ISPA Repository</a>
+          <a href="https://zenodo.org/search?page=1&size=20&q=%22Joana%20I.%20Robalo%22" target="_blank" rel="noreferrer">Zenodo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:jrobalo@ispa.pt">jrobalo@ispa.pt</a></p>
+      <p><strong>Address:</strong> ISPA – Instituto Universitário de Ciências Psicológicas, Sociais e da Vida, Lisbon, Portugal</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Academic homepage</div>
+  </footer>
+</body>
+</html>
